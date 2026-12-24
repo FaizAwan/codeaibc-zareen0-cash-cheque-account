@@ -1,2 +1,5 @@
-# codeaibc-zareen0-cash-cheque-account
-cash cheque account by Zareen
+# cash cheque account
+
+Built by **Zareen** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/zareen0/cash-cheque-account/
